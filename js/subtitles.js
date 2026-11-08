@@ -39,6 +39,9 @@ const profanityRegex = new RegExp(
 // Word Substitution Dictionary - add new "from": "to" pairs here
 const substitutions = {
     'Steven' : 'Stephen',
+    'pubnub' : 'PubNub',
+    'PubMub' : 'PubNub',
+    'PubMed' : 'PubNub',
 };
 // Case-insensitive lookup so matches resolve regardless of input casing
 const substitutionLookup = Object.fromEntries(
