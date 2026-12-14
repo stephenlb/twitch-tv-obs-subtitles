@@ -38,9 +38,14 @@ const profanityRegex = new RegExp(
 
 // Word Substitution Dictionary - add new "from": "to" pairs here
 const substitutions = {
+    'Steve' : 'Stephen',
     'Steven' : 'Stephen',
     'pubnub' : 'PubNub',
     'PubMub' : 'PubNub',
+    'PubMup' : 'PubNub',
+    'PubM' : 'PubNub',
+    'Pub' : 'PubNub',
+    'Nub' : 'PubNub',
     'PubMed' : 'PubNub',
 };
 // Case-insensitive lookup so matches resolve regardless of input casing
